@@ -1,0 +1,6 @@
+{
+  "name": "QaribuChat",
+  "description": "Private messaging, communities, and discovery by QaribuTech",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

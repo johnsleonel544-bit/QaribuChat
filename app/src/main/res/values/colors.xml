@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="qaribu_window_bg">#FFF8F6F1</color>
+    <color name="qaribu_burgundy">#FF72283F</color>
+    <color name="qaribu_burgundy_dark">#FF521A2C</color>
+    <color name="qaribu_coral">#FFE77B75</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

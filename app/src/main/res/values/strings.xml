@@ -1,0 +1,50 @@
+<resources>
+    <string name="app_name">QaribuChat</string>
+    <string name="brand_attribution_prefix">from</string>
+    <string name="brand_attribution_owner">QaribuTech</string>
+    <string name="brand_attribution_author">by Johns Leonel</string>
+    <string name="brand_tagline">Private messaging. Built for communities.</string>
+    <string name="splash_logo_cd">QaribuChat Logo</string>
+    <string name="splash_emblem_cd">QaribuChat Spiral Mark</string>
+
+    <string name="loading_step_init">Preparing secure workspace…</string>
+    <string name="loading_step_vault">Checking local encrypted vault…</string>
+    <string name="loading_step_prefs">Applying theme and preferences…</string>
+    <string name="loading_step_ready">Welcome to QaribuChat</string>
+
+    <string name="nav_chats">Chats</string>
+    <string name="nav_communities">Communities</string>
+    <string name="nav_discover">Discover</string>
+    <string name="nav_profile">Profile</string>
+
+    <string name="onboarding_skip">Skip</string>
+    <string name="onboarding_next">Continue</string>
+    <string name="onboarding_start">Get Started</string>
+
+    <string name="auth_title">Welcome to QaribuChat</string>
+    <string name="auth_subtitle">Your messages stay offline-first and encrypted by design.</string>
+    <string name="auth_continue_phone">Continue with Phone</string>
+    <string name="auth_continue_email">Continue with Email</string>
+    <string name="auth_continue_google">Continue with Google</string>
+    <string name="auth_continue_local">Start Local Profile</string>
+
+    <string name="search_chats_hint">Search conversations</string>
+    <string name="search_discover_hint">Search people, groups, rooms</string>
+    <string name="filter_all">All</string>
+    <string name="filter_unread">Unread</string>
+    <string name="filter_groups">Groups</string>
+    <string name="filter_direct">Direct</string>
+    <string name="pinned_label">Pinned</string>
+    <string name="recent_label">Recent</string>
+    <string name="archived_label">Archived</string>
+    <string name="online_now">Active Now</string>
+
+    <string name="offline_banner_text">Local preview mode · Sync ready when server configured</string>
+    <string name="e2ee_badge_label">E2EE</string>
+    <string name="message_input_hint">Write a message…</string>
+    <string name="send_message_cd">Send message</string>
+    <string name="back_cd">Navigate back</string>
+    <string name="new_chat_cd">New conversation</string>
+    <string name="voice_call_cd">Start voice call</string>
+    <string name="video_call_cd">Start video call</string>
+</resources>
